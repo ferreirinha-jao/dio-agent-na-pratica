@@ -78,20 +78,26 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="940" height="270" alt="image" src="https://github.com/user-attachments/assets/4d1e59a1-158d-4992-ad8b-f002f01f7765" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1587" height="972" alt="image" src="https://github.com/user-attachments/assets/0726d4cb-4f73-4e6f-9c89-691b0471ed27" />
+<img width="1583" height="967" alt="image" src="https://github.com/user-attachments/assets/578ee0fd-bea8-4dd3-8e98-a931de3e5f28" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1582" height="961" alt="image" src="https://github.com/user-attachments/assets/0bfeed36-e95b-4442-8d87-46a15e224381" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1587" height="972" alt="image" src="https://github.com/user-attachments/assets/99dc01b3-f1e2-4d81-bb97-73cb504ae461" />
+<img width="1580" height="965" alt="image" src="https://github.com/user-attachments/assets/f453730d-ca4a-4849-8abe-9e5c64ecaacb" />
+<img width="1586" height="970" alt="image" src="https://github.com/user-attachments/assets/688266b1-13cf-4115-8a9f-2d38040aaf20" />
+<img width="1586" height="966" alt="image" src="https://github.com/user-attachments/assets/e929c32a-b73e-4941-8629-ab9fbedc45d0" />
+<img width="1580" height="963" alt="image" src="https://github.com/user-attachments/assets/639f4ed7-99b4-4480-9cc6-f5234bb246d0" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Eu já uso agentes de IA no dia a dia há cerca de um ano, então a configuração no Codex foi tranquila e a experiência em si não foi novidade pra mim. O que achei interessante foi o foco do DIO Agent: em vez de resolver tudo por você, as skills são desenhadas pra estudar, ele explica conceito no seu nível, monta plano a partir da trilha e, no desafio de código, apontou meu erro sem entregar a resposta pronta. Pra quem tá começando a usar agente agora, deve ajudar bastante a não estudar sozinho. No meu caso, serviu mais como uma forma organizada de acompanhar o bootcamp.
